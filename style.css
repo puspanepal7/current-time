@@ -1,0 +1,20 @@
+.h1{
+    text-align: center;
+    text-decoration: none;
+    color:black;
+    text-wrap: calc();
+}
+button{
+    color: black;
+    align-items: center;
+    background-color: azure;
+
+
+}
+body{
+   
+    padding: 2px;
+    margin:2px;
+    position: fixed;
+
+}
